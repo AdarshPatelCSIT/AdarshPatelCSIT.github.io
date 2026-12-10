@@ -19,3 +19,5 @@ Services and homepage link to the contact form with the inquiry type preselected
 
 ## Updated QA
 462 automated Chromium checks passed across 7 pages and 12 viewport widths (320–1920px), including local links, image rendering, menu, overflow and inquiry selection. Local HTTP navigation was blocked, so HTML/CSS/JS were injected for testing. Live navigation and email delivery remain unverified.
+
+V3: Upload all HTML files and assets/resume-java.pdf and assets/resume-data.pdf. Existing CSS, JS and portrait remain unchanged. Résumés page offers both original PDFs.
